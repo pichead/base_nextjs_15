@@ -1,0 +1,1147 @@
+2025-09-04 22:02:18 [INFO] AnycubicPhotonWorkshop start!
+2025-09-04 22:02:18 [INFO] argc:  2
+2025-09-04 22:02:18 [WARN] "C:/Program Files/AnycubicPhotonWorkshop"
+2025-09-04 22:02:18 [WARN] Successfully init crashpad
+2025-09-04 22:02:19 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 55 Regular L3" '
+2025-09-04 22:02:19 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:02:19 [INFO] ctk manager plugins:  "C:/Program Files/AnycubicPhotonWorkshop/plugins/"
+2025-09-04 22:02:20 [INFO] Load plugin org.commontk.eventadmin success.
+2025-09-04 22:02:20 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/splashwindow.dll"
+2025-09-04 22:02:20 [INFO] Install Plugin Success!
+2025-09-04 22:02:20 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 55 Regular L3" '
+2025-09-04 22:02:20 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:02:21 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/printer.dll"
+2025-09-04 22:02:21 [INFO] Install Plugin Success!
+2025-09-04 22:02:21 [WARN] loadMachineResin currentPrinter(Anycubic Photon Mono 2) init success.
+2025-09-04 22:02:21 [INFO] loadMachineParamRange is success.
+2025-09-04 22:02:21 [INFO] loadMachineResinType is success.
+2025-09-04 22:02:21 [INFO] loadMachineResinName is success.
+2025-09-04 22:02:21 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/mainwindow.dll"
+2025-09-04 22:02:21 [INFO] Install Plugin Success!
+2025-09-04 22:02:22 [INFO] "current server is testserver. 0"
+2025-09-04 22:02:22 [INFO] "environment_url is https://workbentch.s3.us-east-2.amazonaws.com/workshop/environment.ini"
+2025-09-04 22:02:22 [INFO] QmlFactory 0.296 s
+2025-09-04 22:02:22 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/autoupdater.dll"
+2025-09-04 22:02:22 [INFO] Install Plugin Success!
+2025-09-04 22:02:22 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/gareport.dll"
+2025-09-04 22:02:22 [INFO] Install Plugin Success!
+2025-09-04 22:02:22 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/accloud.dll"
+2025-09-04 22:02:22 [INFO] Install Plugin Success!
+2025-09-04 22:02:22 [WARN] ACCloudDataModel::ACCloudDataModel, importTempPath = C:/Users/eeexx/AppData/Local/Temp/ac_cloud/, dowloadPath = C:/Users/eeexx/Downloads/ac_cloud/
+2025-09-04 22:02:22 [WARN] CountriesDataModel::setCurrCountryIdn, newCurrCountryIdn = CN
+2025-09-04 22:02:22 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:22 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:23 [WARN] ACCloudManager::ACCloudManager, cloud model, build_time = 2024-02-28 17:54:44, git_brance = release/pws3.3, git_hash = d70c34a, git_commit = 2024-02-28
+2025-09-04 22:02:23 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/facegen.dll"
+2025-09-04 22:02:23 [INFO] Install Plugin Success!
+2025-09-04 22:02:23 [WARN] Translation::changedSystemLanguage, language = 0
+2025-09-04 22:02:23 [WARN] register  GizmoController
+2025-09-04 22:02:24 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:26 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:26 [INFO] uiState:  false
+2025-09-04 22:02:26 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:26 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:26 [WARN] xChanged 1
+2025-09-04 22:02:26 [INFO] event:  "splash_window_visible" data:  QVariant(bool, false) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:26 [INFO] event:  "main_load" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:26 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:26 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:26 [INFO] uiState:  true
+2025-09-04 22:02:27 [WARN] creating renderer
+2025-09-04 22:02:27 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:02:27 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:02:27 [WARN] deltaX -- :  0
+2025-09-04 22:02:27 [WARN] deltaY -- :  0.25
+2025-09-04 22:02:27 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:02:27 [WARN] create planar shadow node
+2025-09-04 22:02:27 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:02:27 [INFO]  camera_manipulator::home
+2025-09-04 22:02:27 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:27 [INFO]  camera_manipulator::home
+2025-09-04 22:02:27 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:27 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:02:27 [WARN] GL Verison:  0x20d71368710
+2025-09-04 22:02:27 [WARN] GL Renderer:  0x20d6698e0c0
+2025-09-04 22:02:27 [WARN] compile shader program ok
+2025-09-04 22:02:27 [WARN] compile shader program ok
+2025-09-04 22:02:27 [WARN] compile shader program ok
+2025-09-04 22:02:27 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:02:27 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:27 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:27 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:27 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] event:  "updater_init_compeleted" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:27 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:28 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:28 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:28 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:28 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:28 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:28 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:28 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:28 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:28 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:28 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:28 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:28 [INFO] event:  "accloud_start_init" data:  QVariant(int, 0) extentionData:  QVariant(int, 0)
+2025-09-04 22:02:28 [INFO] send post data success!
+2025-09-04 22:02:28 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:28 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:28 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n   2025-09-04 22:02:28 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/printer.dll"
+2025-09-04 22:02:28 [INFO] Install Plugin Success!
+2025-09-04 22:02:28 [WARN] loadMachineResin currentPrinter(Anycubic Photon Mono 2) init success.
+2025-09-04 22:02:28 [INFO] loadMachineParamRange is success.
+2025-09-04 22:02:28 [INFO] loadMachineResinType is success.
+2025-09-04 22:02:28 [INFO] loadMachineResinName is success.
+2025-09-04 22:02:28 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/mainwindow.dll"
+2025-09-04 22:02:28 [INFO] Install Plugin Success!
+2025-09-04 22:02:28 [INFO] "current server is testserver. 0"
+2025-09-04 22:02:28 [INFO] "environment_url is https://workbentch.s3.us-east-2.amazonaws.com/workshop/environment.ini"
+2025-09-04 22:02:28 [INFO] QmlFactory 0.04 s
+2025-09-04 22:02:28 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/autoupdater.dll"
+2025-09-04 22:02:28 [INFO] Install Plugin Success!
+2025-09-04 22:02:28 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/gareport.dll"
+2025-09-04 22:02:28 [INFO] Install Plugin Success!
+2025-09-04 22:02:28 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/accloud.dll"
+2025-09-04 22:02:28 [INFO] Install Plugin Success!
+2025-09-04 22:02:28 [WARN] ACCloudDataModel::ACCloudDataModel, importTempPath = C:/Users/eeexx/AppData/Local/Temp/ac_cloud/, dowloadPath = C:/Users/eeexx/Downloads/ac_cloud/
+2025-09-04 22:02:28 [WARN] CountriesDataModel::setCurrCountryIdn, newCurrCountryIdn = CN
+2025-09-04 22:02:28 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:28 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:29 [WARN] ACCloudManager::ACCloudManager, cloud model, build_time = 2024-02-28 17:54:44, git_brance = release/pws3.3, git_hash = d70c34a, git_commit = 2024-02-28
+2025-09-04 22:02:29 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/facegen.dll"
+2025-09-04 22:02:29 [INFO] Install Plugin Success!
+2025-09-04 22:02:29 [WARN] Translation::changedSystemLanguage, language = 0
+2025-09-04 22:02:29 [WARN] register  GizmoController
+2025-09-04 22:02:29 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:29 [INFO] uiState:  false
+2025-09-04 22:02:29 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:30 [WARN] xChanged 1
+2025-09-04 22:02:30 [INFO] event:  "splash_window_visible" data:  QVariant(bool, false) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:30 [INFO] event:  "main_load" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:30 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:30 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:30 [INFO] uiState:  true
+2025-09-04 22:02:30 [WARN] creating renderer
+2025-09-04 22:02:30 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:02:30 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:02:30 [WARN] deltaX -- :  0
+2025-09-04 22:02:30 [WARN] deltaY -- :  0.25
+2025-09-04 22:02:30 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:02:30 [WARN] create planar shadow node
+2025-09-04 22:02:30 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:02:30 [INFO]  camera_manipulator::home
+2025-09-04 22:02:30 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:30 [INFO]  camera_manipulator::home
+2025-09-04 22:02:30 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:30 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:02:30 [WARN] GL Verison:  0x22c90c35fa0
+2025-09-04 22:02:30 [WARN] GL Renderer:  0x22c872faa50
+2025-09-04 22:02:30 [WARN] compile shader program ok
+2025-09-04 22:02:30 [WARN] compile shader program ok
+2025-09-04 22:02:30 [WARN] compile shader program ok
+2025-09-04 22:02:30 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:02:30 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:30 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:30 [INFO] 2025-09-04 22:02:31 [INFO] uiState:  false
+2025-09-04 22:02:31 [INFO] send post data success!
+2025-09-04 22:03:26 [INFO] scene modifyed:  false
+2025-09-04 22:03:26 [INFO] save support file is success!
+2025-09-04 22:03:28 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:28 [WARN] QThreadStorage: Thread 0x20d639c1350 exited after QThreadStorage 7 destroyed
+:traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:30 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:31 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:31 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:31 [INFO] event:  "accloud_start_init" data:  QVariant(int, 0) extentionData:  QVariant(int, 0)
+2025-09-04 22:02:31 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:31 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [INFO] uiState:  false
+2025-09-04 22:02:31 [WARN] enableMenuShortcut menushort cut: 32
+2025-09-04 22:02:31 [INFO] "doReportImportModelResult!"
+2025-09-04 22:02:31 [INFO] event:  "ga_report" data:  QVariant(QByteArray, "{\n    \"business\": \"model_prepare\",\n    \"elementContent\": \"Import Files\",\n    \"elementType\": \"BUTTON\",\n    \"event\": \"ImportModelResult\",\n    \"function\": \"import_model\",\n    \"module\": \"menu_bar\",\n    \"printerType\": \"LCD\",\n    \"title\": \"\"\n}\n") extentionData:  QVariant(QByteArray, "{\n    \"importType\": \"4\",\n    \"modelInformation\": [\n        {\n            \"fileName\": \"git\",\n            \"fileSize\": 0,\n            \"fileType\": \"\",\n            \"isSuccess\": 1\n        }\n    ],\n    \"numberOfModel\": 1\n}\n")
+2025-09-04 22:02:31 [INFO] "start check autoUpdater!"
+2025-09-04 22:02:31 [INFO] event:  "updater_check" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:31 [INFO] send post data success!
+2025-09-04 22:02:31 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"AppStart\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998151,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:31 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:31 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"ImportModelResult\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998151,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:02:32 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:32 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:32 [INFO] send post data success!
+2025-09-04 22:02:33 [INFO] send post data success!
+2025-09-04 22:02:33 [INFO] uiState:  false
+2025-09-04 22:02:48 [WARN] Retrying to obtain clipboard.
+2025-09-04 22:03:01 [WARN] Retrying to obtain clipboard.
+2025-09-04 22:03:26 [INFO] scene modifyed:  false
+2025-09-04 22:03:26 [INFO] save support file is success!
+2025-09-04 22:03:27 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:27 [WARN] QThreadStorage: Thread 0x22c84456e60 exited after QThreadStorage 7 destroyed
+i 3.0 95 ExtraBold" '
+2025-09-04 22:02:41 [INFO] ctk manager plugins:  "C:/Program Files/AnycubicPhotonWorkshop/plugins/"
+2025-09-04 22:02:41 [INFO] Load plugin org.commontk.eventadmin success.
+2025-09-04 22:02:41 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/splashwindow.dll"
+2025-09-04 22:02:41 [INFO] Install Plugin Success!
+2025-09-04 22:02:41 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 55 Regular L3" '
+2025-09-04 22:02:41 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:02:42 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/printer.dll"
+2025-09-04 22:02:42 [INFO] Install Plugin Success!
+2025-09-04 22:02:42 [WARN] loadMachineResin currentPrinter(Anycubic Photon Mono 2) init success.
+2025-09-04 22:02:42 [INFO] loadMachineParamRange is success.
+2025-09-04 22:02:42 [INFO] loadMachineResinType is success.
+2025-09-04 22:02:42 [INFO] loadMachineResinName is success.
+2025-09-04 22:02:42 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/mainwindow.dll"
+2025-09-04 22:02:42 [INFO] Install Plugin Success!
+2025-09-04 22:02:42 [INFO] "current server is testserver. 0"
+2025-09-04 22:02:42 [INFO] "environment_url is https://workbentch.s3.us-east-2.amazonaws.com/workshop/environment.ini"
+2025-09-04 22:02:42 [INFO] QmlFactory 0.041 s
+2025-09-04 22:02:42 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/autoupdater.dll"
+2025-09-04 22:02:42 [INFO] Install Plugin Success!
+2025-09-04 22:02:42 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/gareport.dll"
+2025-09-04 22:02:42 [INFO] Install Plugin Success!
+2025-09-04 22:02:42 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/accloud.dll"
+2025-09-04 22:02:42 [INFO] Install Plugin Success!
+2025-09-04 22:02:42 [WARN] ACCloudDataModel::ACCloudDataModel, importTempPath = C:/Users/eeexx/AppData/Local/Temp/ac_cloud/, dowloadPath = C:/Users/eeexx/Downloads/ac_cloud/
+2025-09-04 22:02:42 [WARN] CountriesDataModel::setCurrCountryIdn, newCurrCountryIdn = CN
+2025-09-04 22:02:42 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:42 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:43 [WARN] ACCloudManager::ACCloudManager, cloud model, build_time = 2024-02-28 17:54:44, git_brance = release/pws3.3, git_hash = d70c34a, git_commit = 2024-02-28
+2025-09-04 22:02:43 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/facegen.dll"
+2025-09-04 22:02:43 [INFO] Install Plugin Success!
+2025-09-04 22:02:43 [WARN] Translation::changedSystemLanguage, language = 0
+2025-09-04 22:02:43 [WARN] register  GizmoController
+2025-09-04 22:02:44 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:44 [INFO] uiState:  false
+2025-09-04 22:02:44 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:44 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:44 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:44 [WARN] xChanged 1
+2025-09-04 22:02:44 [INFO] event:  "splash_window_visible" data:  QVariant(bool, false) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:44 [INFO] event:  "main_load" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:44 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:44 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:44 [INFO] uiState:  true
+2025-09-04 22:02:45 [WARN] creating renderer
+2025-09-04 22:02:45 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:02:45 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:02:45 [WARN] deltaX -- :  0
+2025-09-04 22:02:45 [WARN] deltaY -- :  0.25
+2025-09-04 22:02:45 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:02:45 [WARN] create planar shadow node
+2025-09-04 22:02:45 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:02:45 [INFO]  camera_manipulator::home
+2025-09-04 22:02:45 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:45 [INFO]  camera_manipulator::home
+2025-09-04 22:02:45 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:45 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:02:45 [WARN] GL Verison:  0x2624412fd20
+2025-09-04 22:02:45 [WARN] GL Renderer:  0x2623a94b620
+2025-09-04 22:02:45 [WARN] compile shader program ok
+2025-09-04 22:02:45 [WARN] compile shader program ok
+2025-09-04 22:02:45 [WARN] compile shader program ok
+2025-09-04 22:02:45 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:02:45 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:45 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:45 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:45 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] event:  "updater_init_compeleted" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:45 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:45 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:45 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:45 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:45 [INFO] event:  "accloud_start_init" data:  QVariant(int, 0) extentionData:  QVariant(int, 0)
+2025-09-04 22:02:45 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:45 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:45 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:45 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:45 [INFO] uiState:  false
+2025-09-04 22:02:45 [WARN] enableMenuShortcut menushort cut: 32
+2025-09-04 22:02:45 [INFO] "doReportImportModelResult!"
+2025-09-04 22:02:45 [INFO] event:  "ga_report" data:  QVariant(QByteArray, "{\n    \"business\": \"model_prepare\",\n    \"elementContent\": \"Import Files\",\n    \"elementType\": \"BUTTON\",\n    \"event\": \"ImportModelResult\",\n    \"function\": \"import_model\",\n    \"module\": \"menu_bar\",\n    \"printerType\": \"LCD\",\n    \"title\": \"\"\n}\n") extentionData:  QVariant(QByteArray, "{\n    \"importType\": \"4\",\n    \"modelInformation\": [\n        {\n            \"fileName\": \"git\",\n            \"fileSize\": 0,\n            \"fileType\": \"\",\n            \"isSuccess\": 1\n        }\n    ],\n    \"numberOfModel\": 1\n}\n")
+2025-09-04 22:02:45 [INFO] "start check autoUpdater!"
+2025-09-04 22:02:45 [INFO] event:  "updater_check" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:45 [INFO] send post data success!
+2025-09-04 22:02:45 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"AppStart\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998165,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:46 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:46 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"ImportModelResult\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998166,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:02:47 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:47 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:47 [INFO] send post data success!
+2025-09-04 22:02:47 [INFO] send post data success!
+2025-09-04 22:02:47 [INFO] uiState:  false
+2025-09-04 22:03:01 [WARN] Retrying to obtain clipboard.
+2025-09-04 22:03:01 [WARN] Retrying to obtain clipboard.
+2025-09-04 22:03:26 [INFO] scene modifyed:  false
+2025-09-04 22:03:26 [INFO] save support file is success!
+2025-09-04 22:03:27 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:27 [WARN] QThreadStorage: Thread 0x26237a90270 exited after QThreadStorage 7 destroyed
+icPhotonWorkshop/plugins/"
+2025-09-04 22:02:47 [INFO] Load plugin org.commontk.eventadmin success.
+2025-09-04 22:02:47 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/splashwindow.dll"
+2025-09-04 22:02:47 [INFO] Install Plugin Success!
+2025-09-04 22:02:47 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 55 Regular L3" '
+2025-09-04 22:02:47 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:02:48 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/printer.dll"
+2025-09-04 22:02:48 [INFO] Install Plugin Success!
+2025-09-04 22:02:48 [WARN] loadMachineResin currentPrinter(Anycubic Photon Mono 2) init success.
+2025-09-04 22:02:48 [INFO] loadMachineParamRange is success.
+2025-09-04 22:02:48 [INFO] loadMachineResinType is success.
+2025-09-04 22:02:48 [INFO] loadMachineResinName is success.
+2025-09-04 22:02:48 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/mainwindow.dll"
+2025-09-04 22:02:48 [INFO] Install Plugin Success!
+2025-09-04 22:02:48 [INFO] "current server is testserver. 0"
+2025-09-04 22:02:48 [INFO] "environment_url is https://workbentch.s3.us-east-2.amazonaws.com/workshop/environment.ini"
+2025-09-04 22:02:48 [INFO] QmlFactory 0.043 s
+2025-09-04 22:02:48 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/autoupdater.dll"
+2025-09-04 22:02:48 [INFO] Install Plugin Success!
+2025-09-04 22:02:48 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/gareport.dll"
+2025-09-04 22:02:48 [INFO] Install Plugin Success!
+2025-09-04 22:02:48 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/accloud.dll"
+2025-09-04 22:02:48 [INFO] Install Plugin Success!
+2025-09-04 22:02:48 [WARN] ACCloudDataModel::ACCloudDataModel, importTempPath = C:/Users/eeexx/AppData/Local/Temp/ac_cloud/, dowloadPath = C:/Users/eeexx/Downloads/ac_cloud/
+2025-09-04 22:02:48 [WARN] CountriesDataModel::setCurrCountryIdn, newCurrCountryIdn = CN
+2025-09-04 22:02:48 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:48 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:49 [WARN] ACCloudManager::ACCloudManager, cloud model, build_time = 2024-02-28 17:54:44, git_brance = release/pws3.3, git_hash = d70c34a, git_commit = 2024-02-28
+2025-09-04 22:02:49 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/facegen.dll"
+2025-09-04 22:02:49 [INFO] Install Plugin Success!
+2025-09-04 22:02:49 [WARN] Translation::changedSystemLanguage, language = 0
+2025-09-04 22:02:49 [WARN] register  GizmoController
+2025-09-04 22:02:49 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:49 [INFO] uiState:  false
+2025-09-04 22:02:49 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:02:49 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] xChanged 1
+2025-09-04 22:02:50 [INFO] event:  "splash_window_visible" data:  QVariant(bool, false) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:50 [INFO] event:  "main_load" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:50 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:50 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:50 [INFO] uiState:  true
+2025-09-04 22:02:50 [WARN] creating renderer
+2025-09-04 22:02:50 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:02:50 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:02:50 [WARN] deltaX -- :  0
+2025-09-04 22:02:50 [WARN] deltaY -- :  0.25
+2025-09-04 22:02:50 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:02:50 [WARN] create planar shadow node
+2025-09-04 22:02:50 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:02:50 [INFO]  camera_manipulator::home
+2025-09-04 22:02:50 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:50 [INFO]  camera_manipulator::home
+2025-09-04 22:02:50 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:02:50 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:02:50 [WARN] GL Verison:  0x23ab3d64b30
+2025-09-04 22:02:50 [WARN] GL Renderer:  0x23aaa7125d0
+2025-09-04 22:02:50 [WARN] compile shader program ok
+2025-09-04 22:02:50 [WARN] compile shader program ok
+2025-09-04 22:02:50 [WARN] compile shader program ok
+2025-09-04 22:02:50 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:02:50 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:50 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] event:  "updater_init_compeleted" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:50 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:02:51 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:02:51 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:02:51 [INFO] event:  "accloud_start_init" data:  QVariant(int, 0) extentionData:  QVariant(int, 0)
+2025-09-04 22:02:51 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:51 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [INFO] uiState:  false
+2025-09-04 22:02:51 [WARN] enableMenuShortcut menushort cut: 32
+2025-09-04 22:02:51 [INFO] "doReportImportModelResult!"
+2025-09-04 22:02:51 [INFO] event:  "ga_report" data:  QVariant(QByteArray, "{\n    \"business\": \"model_prepare\",\n    \"elementContent\": \"Import Files\",\n    \"elementType\": \"BUTTON\",\n    \"event\": \"ImportModelResult\",\n    \"function\": \"import_model\",\n    \"module\": \"menu_bar\",\n    \"printerType\": \"LCD\",\n    \"title\": \"\"\n}\n") extentionData:  QVariant(QByteArray, "{\n    \"importType\": \"4\",\n    \"modelInformation\": [\n        {\n            \"fileName\": \"git\",\n            \"fileSize\": 0,\n            \"fileType\": \"\",\n            \"isSuccess\": 1\n        }\n    ],\n    \"numberOfModel\": 1\n}\n")
+2025-09-04 22:02:51 [INFO] "start check autoUpdater!"
+2025-09-04 22:02:51 [INFO] event:  "updater_check" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:02:51 [INFO] send post data success!
+2025-09-04 22:02:51 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"AppStart\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998171,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:02:51 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:02:51 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"ImportModelResult\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998171,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:02:52 [INFO] send post data success!
+2025-09-04 22:02:52 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:02:52 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:02:52 [INFO] uiState:  false
+2025-09-04 22:02:53 [INFO] send post data success!
+2025-09-04 22:03:01 [WARN] Retrying to obtain clipboard.
+2025-09-04 22:03:26 [INFO] scene modifyed:  false
+2025-09-04 22:03:26 [INFO] save support file is success!
+2025-09-04 22:03:26 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:26 [WARN] QThreadStorage: Thread 0x23aa77a1380 exited after QThreadStorage 7 destroyed
+:03:01 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:03:01 [INFO] ctk manager plugins:  "C:/Program Files/AnycubicPhotonWorkshop/plugins/"
+2025-09-04 22:03:01 [INFO] Load plugin org.commontk.eventadmin success.
+2025-09-04 22:03:01 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/splashwindow.dll"
+2025-09-04 22:03:01 [INFO] Install Plugin Success!
+2025-09-04 22:03:01 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 55 Regular L3" '
+2025-09-04 22:03:01 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:03:02 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/printer.dll"
+2025-09-04 22:03:02 [INFO] Install Plugin Success!
+2025-09-04 22:03:02 [WARN] loadMachineResin currentPrinter(Anycubic Photon Mono 2) init success.
+2025-09-04 22:03:02 [INFO] loadMachineParamRange is success.
+2025-09-04 22:03:02 [INFO] loadMachineResinType is success.
+2025-09-04 22:03:02 [INFO] loadMachineResinName is success.
+2025-09-04 22:03:02 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/mainwindow.dll"
+2025-09-04 22:03:02 [INFO] Install Plugin Success!
+2025-09-04 22:03:02 [INFO] "current server is testserver. 0"
+2025-09-04 22:03:02 [INFO] "environment_url is https://workbentch.s3.us-east-2.amazonaws.com/workshop/environment.ini"
+2025-09-04 22:03:02 [INFO] QmlFactory 0.055 s
+2025-09-04 22:03:02 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/autoupdater.dll"
+2025-09-04 22:03:02 [INFO] Install Plugin Success!
+2025-09-04 22:03:02 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/gareport.dll"
+2025-09-04 22:03:02 [INFO] Install Plugin Success!
+2025-09-04 22:03:02 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/accloud.dll"
+2025-09-04 22:03:02 [INFO] Install Plugin Success!
+2025-09-04 22:03:02 [WARN] ACCloudDataModel::ACCloudDataModel, importTempPath = C:/Users/eeexx/AppData/Local/Temp/ac_cloud/, dowloadPath = C:/Users/eeexx/Downloads/ac_cloud/
+2025-09-04 22:03:02 [WARN] CountriesDataModel::setCurrCountryIdn, newCurrCountryIdn = CN
+2025-09-04 22:03:02 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:03:02 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:03:03 [WARN] ACCloudManager::ACCloudManager, cloud model, build_time = 2024-02-28 17:54:44, git_brance = release/pws3.3, git_hash = d70c34a, git_commit = 2024-02-28
+2025-09-04 22:03:03 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/facegen.dll"
+2025-09-04 22:03:03 [INFO] Install Plugin Success!
+2025-09-04 22:03:03 [WARN] Translation::changedSystemLanguage, language = 0
+2025-09-04 22:03:03 [WARN] register  GizmoController
+2025-09-04 22:03:03 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:03:04 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:03:04 [INFO] uiState:  false
+2025-09-04 22:03:04 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:04 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:04 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:05 [WARN] xChanged 1
+2025-09-04 22:03:05 [INFO] event:  "splash_window_visible" data:  QVariant(bool, false) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:05 [INFO] event:  "main_load" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:05 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:05 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:03:05 [INFO] uiState:  true
+2025-09-04 22:03:05 [WARN] creating renderer
+2025-09-04 22:03:05 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:03:05 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:03:05 [WARN] deltaX -- :  0
+2025-09-04 22:03:05 [WARN] deltaY -- :  0.25
+2025-09-04 22:03:05 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:03:05 [WARN] create planar shadow node
+2025-09-04 22:03:05 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:03:05 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:03:05 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:03:05 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:03:05 [INFO]  camera_manipulator::home
+2025-09-04 22:03:05 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:03:05 [INFO]  camera_manipulator::home
+2025-09-04 22:03:05 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:03:05 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:03:05 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:05 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:03:05 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:03:05 [WARN] GL Verison:  0x1ed9ec13f30
+2025-09-04 22:03:05 [WARN] GL Renderer:  0x1ed95422ab0
+2025-09-04 22:03:05 [WARN] compile shader program ok
+2025-09-04 22:03:05 [WARN] compile shader program ok
+2025-09-04 22:03:05 [WARN] compile shader program ok
+2025-09-04 22:03:05 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:03:05 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] event:  "updater_init_compeleted" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:06 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:03:06 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:03:06 [INFO] event:  "accloud_start_init" data:  QVariant(int, 0) extentionData:  QVariant(int, 0)
+2025-09-04 22:03:06 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:03:06 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [INFO] uiState:  false
+2025-09-04 22:03:06 [WARN] enableMenuShortcut menushort cut: 32
+2025-09-04 22:03:06 [INFO] "doReportImportModelResult!"
+2025-09-04 22:03:06 [INFO] event:  "ga_report" data:  QVariant(QByteArray, "{\n    \"business\": \"model_prepare\",\n    \"elementContent\": \"Import Files\",\n    \"elementType\": \"BUTTON\",\n    \"event\": \"ImportModelResult\",\n    \"function\": \"import_model\",\n    \"module\": \"menu_bar\",\n    \"printerType\": \"LCD\",\n    \"title\": \"\"\n}\n") extentionData:  QVariant(QByteArray, "{\n    \"importType\": \"4\",\n    \"modelInformation\": [\n        {\n            \"fileName\": \"git\",\n            \"fileSize\": 0,\n            \"fileType\": \"\",\n            \"isSuccess\": 1\n        }\n    ],\n    \"numberOfModel\": 1\n}\n")
+2025-09-04 22:03:06 [INFO] "start check autoUpdater!"
+2025-09-04 22:03:06 [INFO] event:  "updater_check" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:06 [INFO] send post data success!
+2025-09-04 22:03:06 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"AppStart\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998186,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:06 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:06 [WARN] QFSFileEngine::open: No 2025-09-04 22:03:06 [INFO] Load plugin org.commontk.eventadmin success.
+2025-09-04 22:03:06 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/splashwindow.dll"
+2025-09-04 22:03:06 [INFO] Install Plugin Success!
+2025-09-04 22:03:07 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 55 Regular L3" '
+2025-09-04 22:03:07 [WARN] Unable to enumerate family ' "Alibaba PuHuiTi 3.0 95 ExtraBold" '
+2025-09-04 22:03:08 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/printer.dll"
+2025-09-04 22:03:08 [INFO] Install Plugin Success!
+2025-09-04 22:03:08 [WARN] loadMachineResin currentPrinter(Anycubic Photon Mono 2) init success.
+2025-09-04 22:03:08 [INFO] loadMachineParamRange is success.
+2025-09-04 22:03:08 [INFO] loadMachineResinType is success.
+2025-09-04 22:03:08 [INFO] loadMachineResinName is success.
+2025-09-04 22:03:08 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/mainwindow.dll"
+2025-09-04 22:03:08 [INFO] Install Plugin Success!
+2025-09-04 22:03:08 [INFO] "current server is testserver. 0"
+2025-09-04 22:03:08 [INFO] "environment_url is https://workbentch.s3.us-east-2.amazonaws.com/workshop/environment.ini"
+2025-09-04 22:03:08 [INFO] QmlFactory 0.085 s
+2025-09-04 22:03:08 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/autoupdater.dll"
+2025-09-04 22:03:08 [INFO] Install Plugin Success!
+2025-09-04 22:03:08 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/gareport.dll"
+2025-09-04 22:03:08 [INFO] Install Plugin Success!
+2025-09-04 22:03:08 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/accloud.dll"
+2025-09-04 22:03:08 [INFO] Install Plugin Success!
+2025-09-04 22:03:08 [WARN] ACCloudDataModel::ACCloudDataModel, importTempPath = C:/Users/eeexx/AppData/Local/Temp/ac_cloud/, dowloadPath = C:/Users/eeexx/Downloads/ac_cloud/
+2025-09-04 22:03:08 [WARN] CountriesDataModel::setCurrCountryIdn, newCurrCountryIdn = CN
+2025-09-04 22:03:08 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:03:08 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:03:09 [WARN] ACCloudManager::ACCloudManager, cloud model, build_time = 2024-02-28 17:54:44, git_brance = release/pws3.3, git_hash = d70c34a, git_commit = 2024-02-28
+2025-09-04 22:03:09 [INFO] [Install Plugin] "C:/Program Files/AnycubicPhotonWorkshop/plugins/facegen.dll"
+2025-09-04 22:03:09 [INFO] Install Plugin Success!
+2025-09-04 22:03:09 [WARN] Translation::changedSystemLanguage, language = 0
+2025-09-04 22:03:09 [WARN] register  GizmoController
+2025-09-04 22:03:09 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:03:10 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:03:10 [INFO] uiState:  false
+2025-09-04 22:03:10 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:11 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:11 [WARN] Cannot open file '', because: No file name2025-09-04 22:03:26 [INFO] scene modifyed:  false
+2025-09-04 22:03:26 [INFO] save support file is success!
+2025-09-04 22:03:28 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:28 [WARN] QThreadStorage: Thread 0x1ed9247e430 exited after QThreadStorage 7 destroyed
+(Invalid)
+2025-09-04 22:03:12 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:12 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:03:12 [INFO] uiState:  true
+2025-09-04 22:03:12 [WARN] creating renderer
+2025-09-04 22:03:12 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:03:12 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:03:12 [WARN] deltaX -- :  0
+2025-09-04 22:03:12 [WARN] deltaY -- :  0.25
+2025-09-04 22:03:12 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:03:12 [WARN] create planar shadow node
+2025-09-04 22:03:12 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:03:12 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:03:12 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:03:12 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:03:12 [INFO]  camera_manipulator::home
+2025-09-04 22:03:12 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:03:12 [INFO]  camera_manipulator::home
+2025-09-04 22:03:12 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:03:12 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:03:12 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:12 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:03:12 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:03:13 [WARN] GL Verison:  0x22529e1e2e0
+2025-09-04 22:03:13 [WARN] GL Renderer:  0x22520754fb0
+2025-09-04 22:03:13 [WARN] compile shader program ok
+2025-09-04 22:03:13 [WARN] compile shader program ok
+2025-09-04 22:03:13 [WARN] compile shader program ok
+2025-09-04 22:03:13 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:03:13 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:03:13 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:13 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:13 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:13 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:13 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:13 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:13 [INFO] event:  "updater_init_compeleted" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:13 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:13 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:13 [INFO] osg_scene_root::traverse nv_class2025-09-04 22:03:15 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:03:15 [INFO] uiState:  false
+2025-09-04 22:03:15 [WARN] enableMenuShortcut menushort cut: 0
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:16 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:16 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:18 [WARN] xChanged 1
+2025-09-04 22:03:18 [INFO] event:  "splash_window_visible" data:  QVariant(bool, false) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:18 [INFO] event:  "main_load" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:18 [INFO] event:  "main_language_changed" data:  QVariant(int, 0) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:18 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:03:18 [INFO] uiState:  true
+2025-09-04 22:03:18 [WARN] creating renderer
+2025-09-04 22:03:18 [WARN] printer valid --:  71.68 44.55
+2025-09-04 22:03:18 [WARN] printer build --:  71.68 44.8
+2025-09-04 22:03:18 [WARN] deltaX -- :  0
+2025-09-04 22:03:18 [WARN] deltaY -- :  0.25
+2025-09-04 22:03:18 [WARN] machine boarder width 1--------------------  0 0.25
+2025-09-04 22:03:18 [WARN] create planar shadow node
+2025-09-04 22:03:18 [WARN] loadGizmoRotationHead OK 576
+2025-09-04 22:03:18 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "NodeVisitor"
+2025-09-04 22:03:18 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "\"CollectedCoordinateSystemNodesVisitor\""
+2025-09-04 22:03:18 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "ComputeBoundsVisitor"
+2025-09-04 22:03:18 [INFO]  camera_manipulator::home
+2025-09-04 22:03:18 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:03:18 [INFO]  camera_manipulator::home
+2025-09-04 22:03:18 [INFO]  camera_manipulator::home/ComputeBound
+2025-09-04 22:03:18 [INFO]  camera_manipulator::home/BoundingSphere
+2025-09-04 22:03:18 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:18 [INFO]  camera_manipulator::home/udpate_view
+2025-09-04 22:03:18 [INFO] osg_scene_root::traverse nv_class =  "" ,name =  "GLObjectsVisitor"
+2025-09-04 22:03:19 [WARN] GL Verison:  0x1b3a09a4560
+2025-09-04 22:03:19 [WARN] GL Renderer:  0x1b397330500
+2025-09-04 22:03:19 [WARN] compile shader program ok
+2025-09-04 22:03:19 [WARN] compile shader program ok
+2025-09-04 22:03:19 [WARN] compile shader program ok
+2025-09-04 22:03:19 [WARN] AnyGizmos::Im3d_Init      LoadCompileShader Ok
+2025-09-04 22:03:19 [WARN] AnyGizmos::Im3d_Init   VAO release Ok
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:19 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:19 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:19 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] event:  "updater_init_compeleted" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:19 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:19 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [INFO] osg_scene_root::traverse nv_class =  "CollectMatchGeodeVisitor" ,name =  "NodeVisitor"
+2025-09-04 22:03:19 [WARN] void __cdecl ACCloudNetRequest::getCountries(void)
+2025-09-04 22:03:19 [WARN] void __cdecl ACCloudNetRequest::getPrintCtrlCodeReasons(void)
+2025-09-04 22:03:19 [INFO] event:  "accloud_start_init" data:  QVariant(int, 0) extentionData:  QVariant(int, 0)
+2025-09-04 22:03:19 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:03:19 [INFO] parseImportFiles other files: C:\Windows\system32\git
+2025-09-04 22:03:19 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:19 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:19 [INFO] uiState:  false
+2025-09-04 22:03:19 [WARN] enableMenuShortcut menushort cut: 32
+2025-09-04 22:03:19 [INFO] "doReportImportModelResult!"
+2025-09-04 22:03:19 [INFO] event:  "ga_report" data:  QVariant(QByteArray, "{\n    \"business\": \"model_prepare\",\n    \"elementContent\": \"Import Files\",\n    \"elementType\": \"BUTTON\",\n    \"event\": \"ImportModelResult\",\n    \"function\": \"import_model\",\n    \"module\": \"menu_bar\",\n    \"printerType\": \"LCD\",\n    \"title\": \"\"\n}\n") extentionData:  QVariant(QByteArray, "{\n    \"importType\": \"4\",\n    \"modelInformation\": [\n        {\n            \"fileName\": \"git\",\n            \"fileSize\": 0,\n            \"fileType\": \"\",\n            \"isSuccess\": 1\n        }\n    ],\n    \"numberOfModel\": 1\n}\n")
+2025-09-04 22:03:19 [INFO] "start check autoUpdater!"
+2025-09-04 22:03:19 [INFO] event:  "updater_check" data:  QVariant(Invalid) extentionData:  QVariant(Invalid)
+2025-09-04 22:03:19 [INFO] send post data success!
+2025-09-04 22:03:20 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"AppStart\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998199,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:25 [INFO] scene modifyed:  false
+2025-09-04 22:03:25 [INFO] save support file is success!
+2025-09-04 22:03:26 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:26 [WARN] QThreadStorage: Thread 0x2251d7cfe00 exited after QThreadStorage 7 destroyed
+', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:20 [WARN] QFSFileEngine::open: No file name specified
+2025-09-04 22:03:20 [WARN] Cannot open file '', because: No file name specified
+2025-09-04 22:03:21 [INFO] sendData:  "{\n    \"appName\": \"AnycubicPhotonWorkshop_V3.3.0\",\n    \"appVersion\": \"v3.3.0\",\n    \"business\": \"\",\n    \"city\": \"0\",\n    \"country\": \"\xE7\xBE\x8E\xE5\x9B\xBD\",\n    \"elementContent\": \"\",\n    \"elementType\": \"\",\n    \"eventName\": \"ImportModelResult\",\n    \"function\": \"\",\n    \"isOverseasVersion\": true,\n    \"module\": \"\",\n    \"pcId\": \"b471b61eb7779d0cb5ed8d271047431b\",\n    \"printerType\": \"\",\n    \"province\": \"0\",\n    \"timestamp\": 1756998201,\n    \"title\": \"\",\n    \"userId\": 0\n}\n"
+2025-09-04 22:03:21 [WARN] void __cdecl EventMiniHandlerCallback::event(const struct ReasonResponse *,unsigned int)
+2025-09-04 22:03:21 [WARN] void __cdecl PrintersDataModel::onReasonResponse(const struct ReasonResponse *,int)
+count = 125
+2025-09-04 22:03:21 [INFO] send post data success!
+2025-09-04 22:03:22 [INFO] uiState:  false
+2025-09-04 22:03:22 [INFO] send post data success!
+2025-09-04 22:03:25 [INFO] scene modifyed:  false
+2025-09-04 22:03:25 [INFO] save support file is success!
+2025-09-04 22:03:27 [INFO] AnycubicPhotonWorkshop end!
+2025-09-04 22:03:27 [WARN] QThreadStorage: Thread 0x1b394442d40 exited after QThreadStorage 7 destroyed
